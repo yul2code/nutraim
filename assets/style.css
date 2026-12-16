@@ -112,7 +112,16 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   background: #fff; border: 1px solid var(--line-strong); border-radius: 999px;
   padding: 6px 14px; font-size: 14px; font-weight: 600; color: var(--ink-soft);
 }
-.hero-note { margin: 20px 0 0; font-size: 14px; color: var(--muted); }
+.hero-cta { margin: 24px 0 0; }
+.hero-cta-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 11px 20px; border-radius: 9px; background: var(--accent);
+  color: #fff; font-size: 15.5px; font-weight: 700;
+  box-shadow: 0 6px 16px rgba(15, 92, 77, .18);
+  transition: background .15s ease, transform .15s ease;
+}
+.hero-cta-link:hover { background: #0b463a; text-decoration: none; transform: translateY(-1px); }
+.hero-note { margin: 16px 0 0; font-size: 14px; color: var(--muted); }
 
 /* ---------------------------------------------------------------- sections */
 .posts-section { padding: 56px 0 8px; }
@@ -265,6 +274,32 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 /* FAQ — 굵은 Q 문단 */
 .prose p > strong:first-child { color: var(--ink); }
 
+/* ---------------------------------------------------------------- CTA: AI 영양제 상담 */
+.cta-nutraim {
+  margin: 40px 0 0; padding: 26px 28px 24px;
+  background: linear-gradient(160deg, #f2f9f6 0%, var(--accent-soft) 100%);
+  border: 1px solid #cfe3db; border-radius: var(--radius);
+}
+.cta-eyebrow {
+  margin: 0 0 8px; font-size: 12.5px; font-weight: 750;
+  letter-spacing: .06em; color: var(--accent-2);
+}
+.cta-title {
+  margin: 0; font-size: 20.5px; line-height: 1.45;
+  letter-spacing: -0.035em; font-weight: 780; color: var(--ink);
+}
+.cta-desc { margin: 10px 0 0; font-size: 15.5px; line-height: 1.7; color: var(--ink-soft); }
+.cta-action { margin: 18px 0 0; }
+.cta-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 12px 20px; border-radius: 9px; background: var(--accent);
+  color: #fff; font-size: 15.5px; font-weight: 700;
+  box-shadow: 0 6px 16px rgba(15, 92, 77, .18);
+  transition: background .15s ease, transform .15s ease;
+}
+.cta-btn:hover { background: #0b463a; text-decoration: none; transform: translateY(-1px); }
+.cta-note { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
+
 /* ---------------------------------------------------------------- notice */
 .notice {
   margin: 34px 0 0; padding: 20px 22px; background: var(--bg-soft);
@@ -359,6 +394,9 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .prose table { font-size: 14.5px; min-width: 380px; }
   .prose thead th, .prose tbody td { padding: 10px 12px; }
   .about-strip > div { padding: 24px 20px; }
+  .cta-nutraim { padding: 22px 20px 20px; }
+  .cta-title { font-size: 18.5px; }
+  .cta-btn { width: 100%; justify-content: center; }
   .site-footer { margin-top: 56px; }
   .pn-next { text-align: left; }
 }
@@ -369,7 +407,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 
 @media print {
-  .site-header, .site-footer, .post-nav, .related, .toc, .notice, .skip { display: none; }
+  .site-header, .site-footer, .post-nav, .related, .toc, .notice, .cta-nutraim, .skip { display: none; }
   body { font-size: 11pt; }
   .prose a { color: #000; }
 }
