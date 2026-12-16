@@ -112,7 +112,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   background: #fff; border: 1px solid var(--line-strong); border-radius: 999px;
   padding: 6px 14px; font-size: 14px; font-weight: 600; color: var(--ink-soft);
 }
-.hero-cta { margin: 24px 0 0; }
+.hero-cta { margin: 24px 0 0; display: flex; flex-wrap: wrap; gap: 10px 12px; }
 .hero-cta-link {
   display: inline-flex; align-items: center; gap: 6px;
   padding: 11px 20px; border-radius: 9px; background: var(--accent);
@@ -121,6 +121,17 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   transition: background .15s ease, transform .15s ease;
 }
 .hero-cta-link:hover { background: #0b463a; text-decoration: none; transform: translateY(-1px); }
+.hero-cta-sub {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 11px 18px; border-radius: 9px; background: #fff;
+  border: 1px solid var(--accent); color: var(--accent);
+  font-size: 15.5px; font-weight: 700;
+  transition: background .15s ease, border-color .15s ease, color .15s ease, transform .15s ease;
+}
+.hero-cta-sub:hover {
+  background: var(--accent-soft); border-color: var(--accent-2); color: var(--accent-2);
+  text-decoration: none; transform: translateY(-1px);
+}
 .hero-note { margin: 16px 0 0; font-size: 14px; color: var(--muted); }
 
 /* ---------------------------------------------------------------- sections */
