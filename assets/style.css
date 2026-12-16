@@ -1,4 +1,4 @@
-/* 뉴트라임 — nutraim.co.kr
+/* 뉴트레임 — nutraim.co.kr
    건강 수치·영양제·검진 제도를 읽기 편하게 정리한 정적 사이트 스타일
    팔레트: 딥 틸/에메랄드 + 깨끗한 오프화이트 */
 
@@ -290,6 +290,7 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 .cta-desc { margin: 10px 0 0; font-size: 15.5px; line-height: 1.7; color: var(--ink-soft); }
 .cta-action { margin: 18px 0 0; }
+.cta-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 12px; margin: 18px 0 0; }
 .cta-btn {
   display: inline-flex; align-items: center; gap: 6px;
   padding: 12px 20px; border-radius: 9px; background: var(--accent);
@@ -298,6 +299,17 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   transition: background .15s ease, transform .15s ease;
 }
 .cta-btn:hover { background: #0b463a; text-decoration: none; transform: translateY(-1px); }
+.cta-sub-btn {
+  display: inline-flex; align-items: center; gap: 6px;
+  padding: 11px 18px; border-radius: 9px; background: #fff;
+  border: 1px solid var(--accent); color: var(--accent);
+  font-size: 15.5px; font-weight: 700;
+  transition: background .15s ease, border-color .15s ease, color .15s ease, transform .15s ease;
+}
+.cta-sub-btn:hover {
+  background: var(--accent-soft); border-color: var(--accent-2); color: var(--accent-2);
+  text-decoration: none; transform: translateY(-1px);
+}
 .cta-note { margin: 10px 0 0; font-size: 13px; color: var(--muted); }
 
 /* ---------------------------------------------------------------- notice */
@@ -396,7 +408,8 @@ a:hover { text-decoration: underline; text-underline-offset: 3px; }
   .about-strip > div { padding: 24px 20px; }
   .cta-nutraim { padding: 22px 20px 20px; }
   .cta-title { font-size: 18.5px; }
-  .cta-btn { width: 100%; justify-content: center; }
+  .cta-actions { gap: 10px; }
+  .cta-btn, .cta-sub-btn { width: 100%; justify-content: center; }
   .site-footer { margin-top: 56px; }
   .pn-next { text-align: left; }
 }
