@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="뉴트라임">
+  <rect width="64" height="64" rx="14" fill="#0f5c4d"/>
+  <path d="M46 17c0 14-8.4 24-21 24-4.2 0-6.6-1-6.6-1 0-14 8.8-23 21.4-23 4 0 6.2 0 6.2 0z" fill="#2f9c7e"/>
+  <path d="M17 51c2.6-11.6 9.6-20.4 22-26" fill="none" stroke="#ffffff" stroke-width="3.4" stroke-linecap="round"/>
+  <circle cx="24.5" cy="40" r="3.2" fill="#e3f1ec"/>
+</svg>
